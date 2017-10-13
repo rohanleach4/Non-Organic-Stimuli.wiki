@@ -36,7 +36,7 @@ In order to stop the ‘spoiling of AI’, N-OS intends to offer a series of the
 Here are some high-level examples of what could be classed as a N-OS. They could be hypothetical concepts or already built objects.
 All obide by the N-OS law
 
-### Thermostat (the simplest N-OS) compare to a synapse
+### Thermostat (the simplest N-OS). A comparison of a metallic strip to a synapse
 One of the simplest examples in the real world that can be classed as a N-OS is a thermostat.
 As the room cools below a predefined point (in this case the room is the thermostats environment and its change is the temperature), a connection is made and the central heating switches on.
 We can draw similarities between this and how a synapse works.
