@@ -2,8 +2,8 @@
 
 ### This is a white paper proposing the use and adoption of N-OS.
 ### http://www.nonorganicstimu.li/
-Consider it a fork of AI, its purpose to empower business professionals with concepts and tools to aid them with their work, without the fear or replacing them.
-It reduces the ‘stress’ on AI, allowing it to grow unimpeded from the demands of of low to mid-level commercial interests.
+Consider it a fork of AI, its purpose, to empower business professionals with concepts and tools to aid them with their work, without the fear or replacing them.
+It reduces the ‘stress’ on AI, allowing it to grow unimpeded from the demands of low to mid-level commercial interests.
 N-OS can add substance and meaning to the Service Design and Data Design mediums.
 
 ## Laws
@@ -15,17 +15,16 @@ Equally, a change could be temperature, an update to an object or a market crash
 >— Living organisms respond to their environment - eSchooltoday
 
 ## Obsolescence
-N-OS will be become obsolete over time as AI takes over the world and destroys mankind.
+N-OS will become obsolete over time as AI takes over the world and destroys mankind.
 ## Complexity
 There is no level of complexity that seemingly needs to be met. It doesn't need to have any concept of machine learning, but it will benefit from it.
 
 ## Purpose
 N-OS is a purposeful model for Marketeers, Business designers, Solution providers, etc.
-A purposeful model for Marketeers, Business designers, Solution providers, etc.
-Presently, there is a common thread between business professionals and their use the term ‘AI’.
+Presently, there is a common thread between business professionals and their use of the term ‘AI’.
 AI is a goto solution/cure-all for almost any business problem.
 It is fair to say that the term AI has been reduced to nothing more than a buzzword. A term that bears little resemblance to what AI is and what it can offer.
-In order to stop the ‘spoiling of AI’, N-OS intends to offer a series of theoretical concepts, tools and services to aid businesses to streamline their work flow, add value to their products and enhance their clients relationships.
+In order to stop the ‘spoiling of AI’, N-OS intends to offer a series of theoretical concepts, tools and services to aid businesses to streamline their work flow, add value to their products and enhance their clients' relationships.
 * Business professionals think they want AI, but mostly they don't
 * They don’t understand what AI is and this could be detrimental to its development
 * Reduces complexity
