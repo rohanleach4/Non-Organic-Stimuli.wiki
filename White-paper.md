@@ -12,7 +12,7 @@ An environment could be the atmosphere, a data file or a stock exchange.
 Equally, a change could be temperature, an update to an object or a market crash.
 
 >Living organisms respond to their environment. Response to stimuli is an important characteristic of life. Anything that causes a living organism to react is called a stimulus (plural is stimuli) Stimuli can be external or internal. It helps the organism to stay in balance.
->— Living organisms respond to their environment - eSchooltoday
+> — Living organisms respond to their environment - eSchooltoday
 
 ## Obsolescence
 N-OS will become obsolete over time as AI takes over the world and destroys mankind.
@@ -33,14 +33,14 @@ In order to stop the ‘spoiling of AI’, N-OS intends to offer a series of the
 
 ## Examples
 Here are some high-level examples of what could be classed as a N-OS. They could be hypothetical concepts or already built objects.
-All obide by the N-OS law
+All abide by the N-OS law
 
 ### Thermostat (the simplest N-OS). A comparison of a metallic strip to a synapse
 One of the simplest examples in the real world that can be classed as a N-OS is a thermostat.
-As the room cools below a predefined point (in this case the room is the thermostats environment and its change is the temperature), a connection is made and the central heating switches on.
+As the room cools below a predefined point (in this case the room is the thermostat's environment and its change is the temperature), a connection is made and the central heating switches on.
 We can draw similarities between this and how a synapse works.
 Simply put, if you were to tread on a pin, you would remove your foot quickly. This happens through a series of electrical and chemical reactions leaping from your foot to your spine, bridging the synapse and sending a result to the muscles in your legs and to your brain.
-The similarities drawn here are between the connection made in the synapse of your vertebrae an
+The similarities drawn here are between the connection made in the synapse of your vertebrae and
 the connection made by the bimetallic strip in the thermostat.
 
 ### Two Alexa’s giving and answering sums
@@ -48,8 +48,8 @@ Setup:
 Take two Alexa’s attached to two separate AWS accounts (you will need to use two different email addresses)
 The Alexa’s will need different wake words
 Both accounts will need a duplicate skill. This skill will consist of a simple sum generator
-Invite one Alexa to start up the other and open its skill and ask it a sum
-The twond will answer the first and then generate a random sum in return
+Invite one Alexa to start up the other and open its skill and ask it a sum.
+The second will answer the first and then generate a random sum in return
 This will repeat until one of them times out.
 This isn’t AI, it is heading in the right direction, but there is no real machine-learning. It would be short-sighted not to appreciate it for what it is. Scale the idea and you could have two independent machines communicating to each other, about almost anything.
 There is tremendous value in this and it can be classed as a N-OS. By having one Alexa posing a question, the other responds to its change in its environment with an answer.
@@ -57,14 +57,14 @@ There is tremendous value in this and it can be classed as a N-OS. By having one
 _Example to follow_
 
 ### Two Alexa’s playing Chess against each other
-The same recipe applies as above, however each Alexa has it’s own Node Chess game installed.
+The same recipe as above applies here, however each Alexa has its own Node Chess game installed.
 There are plenty of suitable examples on NPM and require very little tailoring for Alexa.
-The Chess board is the environment and each Alexa responds to a change in it’s environment. Again, you can challenge whether this is AI or not, but it is a N-OS and reveals tremendous potential.
+The chess board is the environment and each Alexa responds to a change in its environment. Again, you can challenge whether this is AI or not, but it is a N-OS and reveals tremendous potential.
 
 _Example to follow_
 
 ### Smart contracts in a block chain
-Smart contracts in a block chain. Smart contracts are self executing programs that initiates on a set of conditions being met. Smart contracts are can be simple or rich and diverse. The fact that they are self executing qualifies them as N-OS's.
+Smart contracts in a block chain. Smart contracts are self-executing programs that initiates on a set of conditions being met. Smart contracts are can be simple or rich and diverse. The fact that they are self-executing qualifies them as N-OS's.
 
 ### IFTTT (If This Then That)
 IFTTT (If This Then That) is, in its simplest form, a series of conditional statements that are found in applets.
@@ -73,7 +73,7 @@ IFTTT (If This Then That) is, in its simplest form, a series of conditional stat
 ### N-OS as a neural network.
 This conceptual neural network, that can be easily built, is made up of lots of independent nodes, each containing a small to large code base and each doing a different job.
 Each node contains a Sentinel and a Worker.
-The Sentinel is just a simple ‘watch’ file. It watches for a change in it’s environment, which in this case is a data file. If the data file is changed, the Sentinel initiates it’s worker to carry out it’s predefined task.
+The Sentinel is just a simple ‘watch’ file. It watches for a change in its environment, which in this case is a data file. If the data file is changed, the Sentinel initiates it’s worker to carry out its predefined task.
 A network of Sentinels and Workers independently working and ‘tending’ a data source.
 + Data source
 + Web workers are initiated to carry out simple tasks
