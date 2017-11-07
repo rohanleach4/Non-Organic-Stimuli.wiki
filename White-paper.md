@@ -2,6 +2,9 @@
 
 ### This is a white paper proposing the use and adoption of N-OS.
 ### http://www.nonorganicstimu.li/
+
+> N-OS is the spinal column what AI is to the brain
+
 Consider it a fork of AI, its purpose, to empower business professionals with concepts and tools to aid them with their work, without the fear or replacing them.
 It reduces the ‘stress’ on AI, allowing it to grow unimpeded from the demands of low to mid-level commercial interests.
 N-OS can add substance and meaning to the Service Design and Data Design mediums.
