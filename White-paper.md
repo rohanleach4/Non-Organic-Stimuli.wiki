@@ -1,7 +1,6 @@
 # Non-Organic Stimuli (N-OS)
 
 ### This is a white paper proposing the use and adoption of N-OS.
-### http://www.nonorganicstimu.li/
 
 > N-OS is the spinal column, what AI is to the brain
 
