@@ -93,6 +93,7 @@ This model supports:
 In the same way federated governments balance local autonomy with central coordination, the Federated N‑OS enables intelligent design without enforcing rigid control. This is not decentralization for its own sake — it is **purposeful modularity**, rooted in environmental response.
 
 Where AI seeks to interpret, predict, or reason, **N‑OS seeks to act**. And when structured in a federated system, it can do so **at scale, across domains, and without delay**.
+![N-OS Federated diagram](https://github.com/rohanleach4/Non-Organic-Stimuli/blob/master/images/N-OS%20-%20Federated-diagram.png)
 
 ### Example: Analogue Computing as a Natural N‑OS
 
