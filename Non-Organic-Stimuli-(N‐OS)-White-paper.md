@@ -69,6 +69,7 @@ This architecture mirrors biological reflex arcs, where electrical impulses fire
     "thresholdBreached": true
   }
 }
+```
 
 
 ## Examples
