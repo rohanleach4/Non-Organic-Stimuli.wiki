@@ -139,9 +139,9 @@ Where AI seeks to interpret, predict, or reason, **N‑OS seeks to act**. And wh
 
 ### Example: Analogue Computing as a Natural N‑OS
 
-Analogue computers operate without code or symbolic logic. They process real-world signals — voltage, pressure, fluid flow — and respond in real-time. This is computation by environment, not instruction.
+Analogue computers operate without code or symbolic logic. They process real-world signals, such as voltage, pressure, and fluid flow, and respond in real-time. This is computation by environment, not instruction.
 
-A basic op-amp circuit designed to maintain balance across a voltage divider is, in essence, a stimulus-response system. When the voltage on one side shifts, the op-amp adjusts the output to correct it. No learning. No logic tree. Just pure reaction.
+A basic op-amp circuit designed to maintain balance across a voltage divider is, in essence, a stimulus-response system. When the voltage on one side shifts, the op-amp adjusts its output to compensate for it. No learning. No logic tree. Just pure reaction.
 
 This qualifies as an N‑OS:
 
@@ -149,7 +149,7 @@ This qualifies as an N‑OS:
 - **Stimulus**: A change in voltage or current
 - **Response**: Real-time adjustment by the system
 
-Analogue computers exemplify the **spinal nature** of N‑OS. They respond without reasoning — and yet they enable complex behaviors when arranged in systems.
+Analogue computers exemplify the **spinal nature** of N‑OS. They respond without reasoning — and yet they enable complex behaviours when arranged in systems.
 
 In a federated N‑OS, you could imagine:
 
