@@ -94,14 +94,11 @@ This will repeat until one of them times out.
 This isn’t AI; it is heading in the right direction, but it lacks real machine learning. It would be short-sighted not to appreciate it for what it is. Scale the idea and you could have two independent machines communicating with each other, about almost anything.
 There is tremendous value in this, and it can be classed as an N-OS. By having one Alexa pose a question, the other responds to its change in its environment with an answer.
 
-_Example to follow_
-
 ### Two Alexa’s playing Chess against each other
 The same recipe as above applies here; however, each Alexa has its own Node Chess game installed.
 There are plenty of suitable examples on NPM that require minimal tailoring for Alexa.
 The chessboard is the environment, and each Alexa responds to a change in its environment. Again, you can challenge whether this is AI or not, but it is an N-OS and reveals tremendous potential.
 
-_Example to follow_
 
 ### Smart contracts in a blockchain
 Smart contracts in a blockchain. Smart contracts are self-executing programs that initiate when a set of conditions is met. Smart contracts can be simple or rich and diverse. The fact that they are self-executing qualifies them as N-OSs.
@@ -137,6 +134,7 @@ This model supports:
 In the same way federated governments balance local autonomy with central coordination, the Federated N‑OS enables intelligent design without enforcing rigid control. This is not decentralization for its own sake — it is **purposeful modularity**, rooted in environmental response.
 
 Where AI seeks to interpret, predict, or reason, **N‑OS seeks to act**. And when structured in a federated system, it can do so **at scale, across domains, and without delay**.
+
 ![N-OS Federated diagram](https://github.com/rohanleach4/Non-Organic-Stimuli/blob/master/images/N-OS%20-%20Federated-diagram.png)
 
 ### Example: Analogue Computing as a Natural N‑OS
