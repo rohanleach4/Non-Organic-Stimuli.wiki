@@ -28,7 +28,7 @@ To prevent the ‘spoiling of AI’, N-OS aims to provide a range of theoretical
 * N-OS can be as simple as conditional statements
 * N-OS can be as complex as AI
 
-### NERV: The Messaging Layer of N‑OS
+## NERV: The Messaging Layer of N‑OS
 
 **NERV** (Node-Event Reactive Vector) is the messaging backbone of N‑OS.
 
