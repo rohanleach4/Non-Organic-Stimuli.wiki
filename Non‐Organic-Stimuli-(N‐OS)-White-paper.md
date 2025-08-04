@@ -118,7 +118,7 @@ A network of Sentinels and Workers independently working and ‘tending’ a dat
 + As each data web worker and sentinel is an independent file/component/cluster or whatever, they are fully extensible
 + Eventually, sentinels should be able to instruct other workers to rewrite or write new workers to carry out new tasks
 
-### Federated Systems of N‑OS
+## Federated Systems of N‑OS
 
 As the scale and complexity of systems grow, the architecture of N‑OS naturally begins to resemble a **federated model** — a structured network of nodes, each responding to its local environment while cooperating under a shared purpose.
 
@@ -131,7 +131,7 @@ This model supports:
 - **Lateral collaboration** between functional units  
 - **Extensibility**, allowing new units to be plugged in at any level  
 
-In the same way federated governments balance local autonomy with central coordination, the Federated N‑OS enables intelligent design without enforcing rigid control. This is not decentralization for its own sake — it is **purposeful modularity**, rooted in environmental response.
+In the same way federated governments balance local autonomy with central coordination, the Federated N‑OS enables intelligent design without enforcing rigid control. This is not decentralisation for its own sake — it is **purposeful modularity**, rooted in environmental response.
 
 Where AI seeks to interpret, predict, or reason, **N‑OS seeks to act**. And when structured in a federated system, it can do so **at scale, across domains, and without delay**.
 
