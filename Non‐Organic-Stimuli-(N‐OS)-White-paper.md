@@ -23,7 +23,8 @@ AI is a go-to solution/cure-all for almost any business problem.
 It is fair to say that the term AI has been reduced to nothing more than a buzzword. A term that bears little resemblance to what AI is and what it can offer.
 To prevent the ‘spoiling of AI’, N-OS aims to provide a range of theoretical concepts, tools, and services that help businesses streamline their workflows, add value to their products, and improve their clients' relationships.
 * Business professionals think they want AI, but mostly they don't
-* They don’t understand what AI is, and this could be detrimental to its development
+* They don’t understand the full implications of what AI is, and this could be detrimental to their business
+* Predictable results
 * Reduces complexity
 * N-OS can be as simple as conditional statements
 * N-OS can be as complex as AI
