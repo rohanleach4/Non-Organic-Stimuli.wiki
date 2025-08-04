@@ -28,6 +28,49 @@ To prevent the ‘spoiling of AI’, N-OS aims to provide a range of theoretical
 * N-OS can be as simple as conditional statements
 * N-OS can be as complex as AI
 
+### NERV: The Messaging Layer of N‑OS
+
+**NERV** (Node-Event Reactive Vector) is the messaging backbone of N‑OS.
+
+It serves as the **signal propagation protocol** that connects the Core, Sentinels, and Workers within a federated system. Where N‑OS defines the framework for environmental responsiveness, **NERV defines how that responsiveness moves** — quickly, directionally, and with purpose.
+
+Each time a Sentinel detects a change in its local environment, it fires a **NERV signal** — a lightweight, structured event passed across the network. These signals can:
+
+- Trigger Worker actions within the same cluster
+- Notify peer Sentinels of related state changes
+- Escalate or broadcast signals back to the Core
+
+Unlike traditional APIs or message queues, **NERV signals are stimulus-oriented** — they don’t represent intent, but rather *change*. This makes them ideal for fast, low-latency systems where reactivity matters more than cognition.
+
+> **NERV doesn’t think. It transmits.**  
+> **N‑OS interprets. Workers act.**
+
+This architecture mirrors biological reflex arcs, where electrical impulses fire across nerves without requiring conscious input from the brain. Similarly, NERV enables N-OS systems to scale intelligently without relying on centralised intelligence.
+
+---
+
+### NERV Signal Format (v0.1)
+
+```json
+{
+  "id": "uuid-12345",
+  "origin": "sentinel-omega",
+  "environment": "temperature",
+  "change": {
+    "type": "increase",
+    "magnitude": 4.6,
+    "unit": "celsius"
+  },
+  "timestamp": "2025-08-03T16:22:15.033Z",
+  "priority": "high",
+  "route": ["sentinel-omega", "worker-42", "sentinel-alpha"],
+  "metadata": {
+    "trigger": "sensor-9",
+    "thresholdBreached": true
+  }
+}
+
+
 ## Examples
 Here are some high-level examples of what could be classed as an N-OS. They could be hypothetical concepts or already built objects.
 All abide by the N-OS law
